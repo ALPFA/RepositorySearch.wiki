@@ -15,6 +15,7 @@ The goal of this step is to collect project metadata. In the previous step we ha
 
 1. Get release details of projects which have more than 2 versions
 2. Get IssueURLs of these projects and store them in an independent file
+
 The above functionality is achieved by running GetProjectMetadata.java file from the src directory
 
 The sample output is stored as below:
