@@ -18,4 +18,5 @@ The goal of this step is to collect project metadata. In the previous step we ha
 
 The above functionality is achieved by running GetProjectMetadata.java file from the src directory
 
-The sample output is stored as below:
+Each project version details are stored on a separate directory named as project name as shown below:
+![version details](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/versiondetails.png)
