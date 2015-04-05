@@ -5,7 +5,7 @@ The first step in fetching java repositories is to get the list of projects that
 
 ## What to do:
 
-Execute script file located in [/resources] https://github.com/ALPFA/RepositorySearch/tree/master/ParseJSON/resources) directory
+Execute script file located in [resources](https://github.com/ALPFA/RepositorySearch/tree/master/ParseJSON/resources/linux) directory
 
 ## Description:
 
