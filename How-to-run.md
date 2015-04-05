@@ -50,7 +50,7 @@ Execute GetIssueDetailsForProjects.java
 
 ## Description:
 
-The reason for not running this step as part of previous step is the shortage with API rate limit. 
+**The reason for not running this step as part of previous step is the shortage with API rate limit.** 
 In this step we generate bug related metadata for the projects. This issue metadata is in the following format:
 
 `{`
