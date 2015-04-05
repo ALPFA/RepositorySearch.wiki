@@ -31,3 +31,14 @@ By the end of this step we have release details of selected projects and URL of 
 # Generate bug metadata for all the subjects
 Next step is to generate bug related metadata for the projects. This issue metadata is in the following format:
 
+> {
+>     "Project Name": "AxonFramework",
+>     "Closed At": "2012-10-11T11:38:24Z",
+>     "Comments_content": ["Hi Andy,\r\n\r\nthanks for this one!\r\n\r\nAllard"],
+>     "Issue Number": "73",
+>     "Comments": "1",
+>     "Project ID": "2899580",
+>     "Title": "Better index use in MongoSagaRepository",
+>     "Body": "Hi.\r\n\r\nI was having a problem with slow-down when using the MongoSagaRepository which I tracked down to the find by association value query."
+>     "Created At": "2012-10-11T08:37:09Z"
+> }
