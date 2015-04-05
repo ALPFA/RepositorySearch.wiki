@@ -33,30 +33,21 @@ Next step is to generate bug related metadata for the projects. This issue metad
 
 `{`
 
-
      `"Project Name": "AxonFramework",`
-
 
      `"Closed At": "2012-10-11T11:38:24Z",`
 
-
      `"Comments_content": ["Hi Andy,\r\n\r\nthanks for this one!\r\n\r\nAllard"],`
-
 
      `"Issue Number": "73",`
 
-
      `"Comments": "1",`
-
 
      `"Project ID": "2899580",`
 
-
      `"Title": "Better index use in MongoSagaRepository",`
 
-
      `"Body": "Hi.\r\n\r\nI was having a problem with slow-down when using the MongoSagaRepository"`
-
 
      `"Created At": "2012-10-11T08:37:09Z"`
 
