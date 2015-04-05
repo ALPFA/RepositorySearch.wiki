@@ -85,3 +85,13 @@ Each metadata object for an issue will be in above format. If there are 100 clos
 This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available.
 
 Executing this program in parallel from multiple machines and multiple client_ids is one option which will be looked into in future.
+
+# 4. Download zip/tar files of source code
+
+## What to do:
+
+Execute DownloadTarBalls.java (for linux) or DownloadZipBalls.java (for windows)
+
+## Description:
+
+This program downloads compressed folder of source code for our subjects. It downloads source code of all the versions of project.
