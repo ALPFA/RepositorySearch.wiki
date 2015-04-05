@@ -20,3 +20,14 @@ The above functionality is achieved by running GetProjectMetadata.java file from
 
 Each project version details are stored on a separate directory named as project name as shown below:
 ![version details](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/versiondetails.png)
+
+In addition to this 2 JSON files are generated. They are 
+
+1. IssueURLs.JSON: This file stores the URLs of bug trackers of selected subjects
+2. NameAndIds.JSON: This file stores a map of project names and their ids which will help us in next steps
+
+By the end of this step we have release details of selected projects and URL of bug trackers for selected subjects.
+
+# Generate bug metadata for all the subjects
+Next step is to generate bug related metadata for the projects. This issue metadata is in the following format:
+
