@@ -1,7 +1,7 @@
 This wiki page explains the sequence in which the code has to be executed.
 
 The first step in fetching java repositories is to get the list of projects that might be possible subjects for ALPFA algorithm to test. This step is done as below
-# Fetch initial project list - using bat/sh files
+# 1.Fetch initial project list - using bat/sh files
 
 ## What to do:
 
@@ -17,7 +17,7 @@ Execute script file located in [resources](https://github.com/ALPFA/RepositorySe
 6. The further details of search API can be found [here](https://developer.github.com/v3/search/#about-the-search-api)
 7. Please edit these script files to provide the directory location that is meaningful with your local machine. In my local machine these search results are placed in _/home/theja/ALPFA/SearchResults_ location
 
-# Generate Project Metadata
+# 2.Generate Project Metadata
 
 ## What to do:
 
@@ -42,7 +42,7 @@ In addition to this 2 JSON files are generated. They are
 
 By the end of this step we have release details of selected projects and URL of bug trackers for selected subjects.
 
-# Generate bug metadata for all the subjects
+# 3.Generate bug metadata for all the subjects
 
 ## What to do:
 
@@ -50,7 +50,8 @@ Execute GetIssueDetailsForProjects.java
 
 ## Description:
 
-Next step is to generate bug related metadata for the projects. This issue metadata is in the following format:
+The reason for not running this step as part of previous step is the shortage with API rate limit. 
+In this step we generate bug related metadata for the projects. This issue metadata is in the following format:
 
 `{`
 
@@ -68,7 +69,7 @@ Next step is to generate bug related metadata for the projects. This issue metad
 
      `"Title": "Better index use in MongoSagaRepository",`
 
-     `"Body": "Hi.\r\n\r\nI was having a problem with slow-down when using the MongoSagaRepository"`
+     `"Body": "Hi.I was having a problem with slow-down when using the MongoSagaRepository"`
 
      `"Created At": "2012-10-11T08:37:09Z"`
 
@@ -78,3 +79,7 @@ Next step is to generate bug related metadata for the projects. This issue metad
 Each metadata object for an issue will be in above format. If there are 100 closed bugs in a projects there will be 100 such objects in the respective directory for that project.
 
 ![Issues_metadata location](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/issue_metadata.png)
+
+## API Issues:
+
+This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available.
