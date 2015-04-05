@@ -9,3 +9,11 @@ The first step in fetching java repositories is to get the list of projects that
 5. The Github API limits us to fetch only first 1000 results. Github support replied that can't provide a further increase in the rate limit for the Search API.
 6. The further details of search API can be found [here](https://developer.github.com/v3/search/#about-the-search-api)
 7. Please edit these script files to provide the directory location that is meaningful with your local machine. In my local machine these search results are placed in _/home/theja/ALPFA/SearchResults_ location
+
+# Generate Project Metadata
+The goal of this step is to collect project metadata. In the previous step we have the name of projects which are possible test subjects. Using those files we extract the following metadata
+1. Get release details of projects which have more than 2 versions
+2. Get IssueURLs of these projects and store them in an independent file
+The above functionality is achieved by running GetProjectMetadata.java file from the src directory
+
+The sample output is stored as below:
