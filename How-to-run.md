@@ -55,3 +55,5 @@ Next step is to generate bug related metadata for the projects. This issue metad
 `}`
 
 Each metadata object for an issue will be in above format. If there are 100 closed bugs in a projects there will be 100 such objects in the respective directory for that project.
+
+![Issues_metadata location](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/issue_metadata.png)
