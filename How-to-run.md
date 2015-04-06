@@ -76,13 +76,13 @@ In this step we generate bug related metadata for the projects. This issue metad
 
 `}`
 
-Each metadata object for an issue will be in above format. If there are 100 closed bugs in a projects there will be 100 such objects in the respective directory for that project. Each issue object is saved as bugMumber.json
+Each metadata object for an issue will be in above format. If there are 100 closed bugs in a projects there will be 100 such objects in the respective directory for that project. Each issue object is saved as bugNumber.json
 
 ![Issues_metadata location](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/IssueObjects.png)
 
 ## API Issues:
 
-This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available.
+This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available. **With few trails from my end the average run time to fetch all these objects is 3 hours 30 minutes including 3 hour sleep time**
 
 Executing this program in parallel from multiple machines and multiple client_ids is one option which will be looked into in future.
 
