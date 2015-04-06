@@ -78,7 +78,7 @@ In this step we generate bug related metadata for the projects. This issue metad
 
 Each metadata object for an issue will be in above format. If there are 100 closed bugs in a projects there will be 100 such objects in the respective directory for that project. Each issue object is saved as bugMumber.json
 
-![Issues_metadata location](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/issue_metadata.png)
+![Issues_metadata location](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/IssueObjects.png)
 
 ## API Issues:
 
