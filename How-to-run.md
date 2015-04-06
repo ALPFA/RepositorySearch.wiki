@@ -98,6 +98,6 @@ This program downloads compressed folder of source code for our subjects. It dow
 
 ![downloaded sourcecode](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/download_sourcecode.png)
 
-This program took around 1 hour 30 minutes to download all the compressed folders on my machine. The compressed files for all projects took around 9 GB.
+This program took around 1 hour 30 minutes to download all the compressed folders on my machine. The compressed files for all projects took around **9 GB**.
 
-With this initial search criteria we have around 143 projects as our test subjects. To further improve our result at this level we have to modify our search query on shell script file used in step 1.
+With this initial search criteria **we have around 143 projects as our test subjects**. To further improve our result at this level we have to modify our search query on shell script file used in step 1.
