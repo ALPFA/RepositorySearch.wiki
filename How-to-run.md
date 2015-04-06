@@ -97,3 +97,5 @@ Execute DownloadTarBalls.java (for linux) or DownloadZipBalls.java (for windows)
 This program downloads compressed folder of source code for our subjects. It downloads source code of all the versions of project.
 
 ![downloaded sourcecode](https://github.com/ALPFA/RepositorySearch/blob/master/ParseJSON/images/download_sourcecode.png)
+
+This program took around 1 hour 30 minutes to download all the compressed folders on my machine.
