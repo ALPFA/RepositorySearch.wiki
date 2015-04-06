@@ -82,7 +82,7 @@ Each metadata object for an issue will be in above format. If there are 100 clos
 
 ## API Issues:
 
-This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available. **With few trails from my end the average run time to fetch all these objects is 3 hours 30 minutes including 3 hour sleep time**
+This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available. **With few trails from my end the average run time to fetch all these objects is 3 hours 30 minutes which includes 3 hour of sleep time**
 
 Executing this program in parallel from multiple machines and multiple client_ids is one option which will be looked into in future.
 
