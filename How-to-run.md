@@ -84,6 +84,8 @@ Each metadata object for an issue will be in above format. If there are 100 clos
 
 This program will use all the API rate limit assigned to us. Thus this program checks what capacity we are left with and depending on remaining quota sleeps for an hour and then continues the execution when we have full quota of 5000 requests available. **With few trails from my end the average run time to fetch all these objects is 3 hours 30 minutes which includes 3 hour of sleep time**
 
+**Update: For 3 days from 6th April 2015 we have increased ratelimit of about 12500 requests/ hour**
+
 Executing this program in parallel from multiple machines and multiple client_ids is one option which will be looked into in future.
 
 # 4. Download zip/tar files of source code
